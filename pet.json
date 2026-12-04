@@ -1,0 +1,8 @@
+{
+  "id": "startrail-bailong",
+  "displayName": "大白龙·星轨礼装",
+  "description": "掌心托着会眨眼和轻弹的小 dot 的 Q 版白龙。",
+  "spritesheetPath": "spritesheet.png",
+  "spriteVersionNumber": 2,
+  "kind": "person"
+}
